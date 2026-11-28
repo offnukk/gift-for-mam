@@ -1,0 +1,198 @@
+h1{ 
+   color: brown; 
+   font-size: 50px;
+   text-align: center;
+   margin-bottom:20px;
+   text-shadow:0px 5px 15px rgba(0,0,0,0.1) ;
+}
+
+   @media (max-width: 600px) {
+    h1  {font-size:32px;}
+      .заголовок{letter-spacing: 0.5px;
+    }
+   }
+ 
+ p {
+   color:#806348;
+   font-size: 18px;
+   line-height: 1.6;
+   text-align:center;
+ }
+ 
+ .card { 
+  background-color: #FFFCF5;
+  padding: 25px;
+  border-radius: 15px; /*скругление углов*/
+  margin-bottom: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.8s;
+  min-width: 180px;
+  border:  1px solid #e8dccb;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1) ;
+  width: 35%;
+ }
+ .cards-container{
+  display:flex ;
+  gap:20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+ }
+ @media (max-width: 600px) {
+    .cards-container {
+        flex-direction: column;
+       }
+        .card {
+  padding: 15px;
+    }
+}
+.card:hover {  /* ховер сообщается когда курсор наведен на блок */
+  background-color: beige;
+  transform: translateY(-5px); /* нужно чтобы поднять по Y на 5px */
+}
+.card {
+  transition:0.3s;  /* добавлено для плавности анимаций */
+}
+.card {
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1); /* box shadow добавляет мягкую тень*/
+  border: 1px solid #e8dccb; /* border создает тонкую рамку 1px это толщина рамки solid сплошная линия*/
+}
+
+.class {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px ;
+}
+ .memory-photo {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  display: block;
+  margin:  0 auto;
+object-fit: cover;
+border-radius: 10px;
+border: 2px solid beige;
+ transition: opacity 0.4s,transform 0.5s ease;
+}
+.memory-photo:hover {
+   transform: scale(1.05);
+}
+.letter {
+  background-color: #EAD7B7;
+  max-width: 800px;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 30px auto;
+  border: 10px  #D8C3A5 ;
+  box-shadow:0px 3px 10px rgba(0,0,0,0.1);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1.5s;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content:  center;
+  align-items: center;
+  height: 100vh;
+  gap: 20px;
+  background:linear-gradient(#FFF8E7, #F5D6C6);
+}
+.card {
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+nav {
+  justify-content: center;
+  gap: 30px;
+  display:flex;
+}
+nav a{
+  text-decoration: none;
+  color: brown;
+   transition: color 0.5s ease, transform 0.5s ease;
+}
+nav a:hover { 
+  color: #c08050;
+  transform: translateY(-5px);
+}
+nav {
+  background-color: #F5F5DC;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  flex-wrap: wrap;
+}
+.заголовок {
+  letter-spacing: 1px;
+  word-spacing: 3px;
+}
+.polaroid {
+  max-width: 380px;
+  margin:20px auto;
+  background-color: white;
+  padding: 15px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+  transform: rotate(-3deg);
+  margin-bottom: 40px;
+  transition: 0.5s ease;
+}
+.polaroid:hover{
+  transform: translateY(-5px) rotate(-3deg);
+}
+.memories {
+  padding: 60px;
+  text-align: center;
+ background-image: linear-gradient(#FFF8E7,#F5D6C6);
+}
+@media (max-width: 600px) {
+  .memories {
+    padding: 25px;
+  }
+}
+.quotes {
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 80px;
+}
+.quotes h2{
+  text-align: center;
+}
+.letter h2 {
+  text-align: center;
+}
+#prev, #next {
+  background-color: #F5F5DC;
+  color: brown;
+  border:none;
+  border-radius: 10px;
+cursor:pointer ;
+padding:12px 25px ;
+
+ }
+#prev:hover, #next:hover{
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.25);
+}
+body {
+   height: 100vh;
+   background:linear-gradient(#FFF8E7, #F5D6C6);
+}
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+ 
