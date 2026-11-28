@@ -24,8 +24,8 @@ h1{
   padding: 25px;
   border-radius: 15px; /*скругление углов*/
   margin-bottom: 30px;
-  opacity: 0;
-  transform: translateY(20px);
+  opacity: 1;
+  transform: translateY(0px);
   transition: 0.8s;
   min-width: 180px;
   border:  1px solid #e8dccb;
