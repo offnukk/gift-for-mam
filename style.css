@@ -19,18 +19,21 @@ h1{
    text-align:center;
  }
  
- .card { 
-  background-color: #FFFCF5;
-  padding: 25px;
-  border-radius: 15px; /*скругление углов*/
-  margin-bottom: 30px;
-  opacity: 0;
-  transform: translateY(20px);
-  transition: 0.8s;
-  border:  1px solid #e8dccb;
-  box-shadow: 0px 5px 15px rgba(0,0,0,0.1) ;
- width: 35%;
-    min-width: 180px;
+ .card {
+    background-color: #FFFCF5;
+    padding: 25px;
+    border-radius: 15px;
+    margin-botoom:30px;
+    border: 1px solid #e8dccb;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    width: 35%;
+    box-sizing: border-box;
+    margin: 0;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s, transform 0.8s;
+}
  }
   .cards-container {
     display: grid;
