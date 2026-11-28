@@ -2,11 +2,13 @@
 // Переключение фотографий на странице воспоминаний
 if (document.querySelector(".memory-photo")) {
     const photos = [
-        "images/mom.jpg",
-        "images/mom3.jpg",
-        "images/mom4.jpg",
-        "images/mom5.jpg"
-    ];
+       const photos = [
+    "mom.jpg",
+    "mom3.jpg",
+    "mom4.jpg",
+    "mom5.jpg"
+];
+
 
     let currentPhoto = 0;
 
