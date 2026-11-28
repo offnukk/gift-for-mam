@@ -33,21 +33,21 @@ h1{
     min-width: 180px;
  }
  .cards-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
-    flex-direction: row;
-    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 @media (max-width: 600px) {
     .cards-container {
-        flex-direction: column;
+        grid-template-columns: 1fr;
     }
 
     .card {
-        padding: 15px;
+        width: 100%;
+        box-sizing: border-box;
     }
 }
 .card:hover {  /* ховер сообщается когда курсор наведен на блок */
