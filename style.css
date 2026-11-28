@@ -15,31 +15,22 @@ p {
 }
 
 /* Карточки с цитатами */
-.cards-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: stretch;
-    gap: 20px;
-    width: 100%;
-    max-width: 850px;
-    margin: 0 auto;
+ .cards-container{
+  display:flex ;
+  gap:20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+ }
+ @media (max-width: 600px) {
+    .cards-container {
+        flex-direction: column;
+       }
+        .card {
+  padding: 15px;
+    }
 }
-
-.card {
-    background-color: #FFFCF5;
-    padding: 25px;
-    border-radius: 15px;
-    border: 1px solid #e8dccb;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-
-    width: calc(50% - 10px);
-    box-sizing: border-box;
-    margin: 0;
-
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
 .card:hover {
