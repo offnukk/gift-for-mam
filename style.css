@@ -187,7 +187,11 @@ body {
    height: 100vh;
    background:linear-gradient(#FFF8E7, #F5D6C6);
 }
-
+.cards-container .card {
+    width: 35%;
+    min-width: 180px;
+    margin: 0;
+}
 
 
 
