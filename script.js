@@ -5,7 +5,7 @@ if (document.querySelector(".memory-photo")) {
     "mom.jpg",
     "mom3.jpg",
     "mom4.jpg",
-    "mom5.jpg"
+    "mom5.JPG"
 ];
 
 
