@@ -32,20 +32,17 @@ h1{
  width: 35%;
     min-width: 180px;
  }
-  .cards-container{
-  display:flex ;
-  gap:20px;
-  justify-content: center;
-  flex-wrap: wrap;
-  flex-direction: row;
-  align-items: center;
- }
- @media (max-width: 600px) {
+  .cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
     .cards-container {
-        flex-direction: column;
-       }
-        .card {
-  padding: 15px;
+        grid-template-columns: 1fr;
     }
 }
 .card:hover {  /* ховер сообщается когда курсор наведен на блок */
